@@ -1,1 +1,1 @@
-!!!include:manual3_home_new
+{"gitdown": "include", "file": "manual3_home_new.md"}

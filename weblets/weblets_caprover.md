@@ -33,7 +33,7 @@ It has following benefits :
 
 ### Usage
 
-!!!include:weblets_play_go
+{"gitdown": "include", "file": "weblets_play_go.md"}
 
 ![](img/new_cap1.png)
 

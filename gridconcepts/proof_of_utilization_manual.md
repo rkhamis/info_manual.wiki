@@ -1,8 +1,8 @@
 ![](img/proof_utilization_.png)
+<!-- 
+# Proof of Utilization on ThreeFold Grid 3.0 -->
 
-# Proof of Utilization on ThreeFold Grid 3.0
 
-!!!include:threefold:utility_token_model
 
 
 ## TFChain 3.0
@@ -15,7 +15,7 @@ If a user wants to use Internet Capacity (storage, compute and network) on the T
 
 ## Proof of Utilization
 
-All resource utilisation is registered on the TFChain on an hourly basis. We call this [Proof Of Utilization](threefold:proof_of_utilization).
+All resource utilisation is registered on the TFChain on an hourly basis. We call this [Proof Of Utilization](https://library.threefold.me/info/manual/#/threefold__proof_of_utilization).
 
 TFGrid is tracking utilization based on following parameters:
 
@@ -31,9 +31,8 @@ and network utilization :
 ## Discount on staked tokens
 
 A personal automatic staking mechanism has been put in place that provides token holders with discounts on the capacity they purchase.
+[see here](https://library.threefold.me/info/manual/#/manual__proof_of_utilization_manual?id=discount-on-staked-tokens)
 
-!!!include:threefold:staking_discount_levels0
-
-A more detailed overview of prices can be found [here](threefold:pricing).
+A more detailed overview of prices can be found [here](https://library.threefold.me/info/manual/#/threefold__pricing).
 
 !!!def alias:grid_billing

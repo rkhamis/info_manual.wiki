@@ -2,7 +2,7 @@
 
 The portal is an easy interface containing all elements needed to create an account, a twin, money transfers on tfchain, and farm management, and can be found : 
 
-!!!include:tfchain_portal_list
+{"gitdown": "include", "file": "tfchain_portal_list.md"}
 
 ![](img/grid3_portal_account.png ':size=600')
 

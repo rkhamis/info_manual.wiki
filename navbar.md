@@ -1,1 +1,1 @@
-!!!include:navbar_include
+{"gitdown": "include", "file": "navbar_include.md"}

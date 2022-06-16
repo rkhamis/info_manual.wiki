@@ -1,6 +1,5 @@
 ## TFChain on Testnet
 
-!!!include grid3_portal_notice
 
 For deployments, you'll need a TF-Chain account and a twin registered. You'll need both your mnemonic phrase and TwinID to pass to the Terraform plugin.
 
@@ -15,7 +14,6 @@ For deployments, you'll need a TF-Chain account and a twin registered. You'll ne
 ## Create Twin
 
 ### Create account on Substrate using Polkadot
-!!!include:grid3_testnet_account_activation
 
 
 ### Create Twin on Substrate using Polkadot

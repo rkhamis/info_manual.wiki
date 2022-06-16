@@ -7,7 +7,7 @@
 - `cd myfirstproject`
 - create `main.tf`  <- creates the terraform main file 
 
-!!!include:terraform_basic_example
+{"gitdown": "include", "file": "terraform_basic_example.md"}
 
 
 ## Create

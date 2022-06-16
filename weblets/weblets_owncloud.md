@@ -3,7 +3,7 @@
 [ownCloud](https://owncloud.com/) develops and provides open-source software for content collaboration, allowing teams to easily share and work on files seamlessly regardless of device or location.
 
 
-!!!include:weblets_play_go
+{"gitdown": "include", "file": "weblets_play_go.md"}
 - Make sure you have an activated [profile](weblets_profile_manager)
 - Click on the **Owncloud** tab
 

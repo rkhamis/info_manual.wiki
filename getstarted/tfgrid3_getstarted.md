@@ -8,7 +8,7 @@
 
 ## Your First Virtual Machine.
 
-!!!include:getstarted_toc
+{"gitdown": "include", "file": "getstarted_toc.md"}
 
 
 

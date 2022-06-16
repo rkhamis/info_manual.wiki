@@ -40,7 +40,7 @@ provider "threefold" {
 
 ### Deployment example
 
-!!!include:terraform_basic_example
+{"gitdown": "include", "file": "./../terraform_basic_example.md"}
 
 ### Remarks
 

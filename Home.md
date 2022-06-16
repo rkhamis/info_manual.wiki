@@ -1,9 +1,9 @@
 - [**To Home Knowledgebase**](https///library.threefold.me/info/threefold/)
 -----------
 **Manual 3.0 - alpha6**
-- [**Getting Started**](tfgrid3_getstarted)
+- [**Getting Started**](getstarted/tfgrid3_getstarted)
 - [How it works](grid3_howitworks)
-- [Conceptsmanual3_home_new)
+- [Conceptsmanual3_home_new]
     - [Grid Primitives](threefold/tfgrid_primitives)
     - [Proof of Utilization](proof_of_utilization_manual)
 - [TFGrid Tools](tfgrid_services)

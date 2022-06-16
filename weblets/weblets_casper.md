@@ -2,7 +2,7 @@
 
 [Casper Network](https://casperlabs.io/)is a blockchain protocol built from the ground up to remain true to core Web3 principles and adapt to the needs of our evolving world.
 
-!!!include:weblets_play_go
+{"gitdown": "include", "file": "weblets_play_go.md"}
 - Make sure you have an activated [profile](weblets_profile_manager)
 - Click on the **Casperlabs** tab
 

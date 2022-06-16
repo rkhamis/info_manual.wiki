@@ -2,7 +2,7 @@
 
 Deploy a new virtual machine on the Threefold Grid
 
-!!!include:weblets_play_go
+{"gitdown": "include", "file": "weblets_play_go.md"}
 - Make sure you have an activated [profile](weblets_profile_manager) 
 - Click on the **Virtual Machine** tab
 

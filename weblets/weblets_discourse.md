@@ -3,7 +3,7 @@
 [Discourse](https://www.discourse.org/) is the 100% open source discussion platform built for the next decade of the Internet. Use it as a mailing list, discussion forum, long-form chat room, and more!
 
 
-!!!include:weblets_play_go
+{"gitdown": "include", "file": "weblets_play_go.md"}
 - Make sure you have an activated [profile](weblets_profile_manager)
 - Click on the **Discourse** tab
 

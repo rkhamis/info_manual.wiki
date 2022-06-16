@@ -4,6 +4,6 @@
 
 This UI allows you to find nodes in the world which fulfil your requirements
 
-!!!include:explorer_list
+{"gitdown": "include", "file": "explorer_list.md"}
 
-!!!include:explorer_toc
+{"gitdown": "include", "file": "explorer_toc.md"}

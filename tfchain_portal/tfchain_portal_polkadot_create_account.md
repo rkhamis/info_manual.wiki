@@ -19,8 +19,8 @@ Once the account is generated, activate it by accepting the Terms & Conditions. 
 
 ![](img/grid3_portal_terms_conditions.png ':size=600')
 
-!!!include:tfchain_portal_list
+{"gitdown": "include", "file": "tfchain_portal_list.md"}
 
 >> PLEASE DO NOT FORGET TO REMEMBER YOUR MNEMONIC WORDS, YOU WILL NEED THEM IN NEXT STEPS.
 
-!!!include:tfchain_portal_toc
+{"gitdown": "include", "file": "tfchain_portal_toc.md"}

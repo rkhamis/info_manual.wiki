@@ -2,7 +2,7 @@
 
 ## Go to the Portal
 
-!!!include:tfchain_portal_list
+{"gitdown": "include", "file": "tfchain_portal_list.md"}
 
 ## Create a Twin
 
@@ -27,4 +27,4 @@ Shoud see something like:
 
 ![](img/grid3_portal_twin_created.png ':size=600')
 
-!!!include:tfchain_portal_toc
+{"gitdown": "include", "file": "tfchain_portal_toc.md"}

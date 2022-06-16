@@ -1,6 +1,6 @@
 ## Report Explorer Bugs:
 
-!!!include:report_issue_fr_include
+{"gitdown": "include", "file": "./../support/report_issue_fr_include.md"}
 
 ### If you are an expert user.
 
@@ -8,4 +8,4 @@ Please open a github issue in [grid_explorer_ui repo](https://github.com/threefo
 
 Also to plan your deployment beyond the explorer capabilities you can use these [graphql example queries](explorer_graphql_examples)
 
-!!!include:explorer_toc
+{"gitdown": "include", "file": "explorer_toc.md"}

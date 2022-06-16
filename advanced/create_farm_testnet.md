@@ -42,7 +42,6 @@ Browse to https://activation.test.grid.tf/activation/ and input your account add
 
 ## Step 4: Activate your account
 
-!!!include:grid3_testnet_account_activation level:2
 
 ## Step 5: Create a Twin
 

@@ -22,7 +22,7 @@ Network setup will also look different. `PUB` will show `not configured` which i
 
 You can use the Grid Explorer to check that your node is utilizing all of its disks and if it is online. Use the link for the network your node is on shown below. You can filter by your farm id to only show nodes attached to your farm.
 
-!!!include:explorer_list
+{"gitdown": "include", "file": "./../explorer/explorer_list.md"}
 
 ### Finished
 

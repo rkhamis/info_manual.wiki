@@ -1,11 +1,9 @@
 ## TFChain on mainnet
 
-!!!include grid3_portal_notice
 
 For deployments, you'll need a TF-Chain account and a twin registered. You'll need both your mnemonic phrase and TwinID to pass to the Terraform plugin.
 
 #### Important notes:
-!!!include grid3_portal_notice
 
 - You must choose `ed25519` as the "crypto type" when setting up your account
 - The testnet used real TFT, which can be transferred from Stellar over the Stellar-Substrate Bridge (url TO DO).
@@ -14,7 +12,6 @@ For deployments, you'll need a TF-Chain account and a twin registered. You'll ne
 ## Create Twin
 
 ### Create account on Substrate using Polkadot
-!!!include:grid3_testnet_account_activation
 
 
 ### Add types in the UI
@@ -37,7 +34,6 @@ For deployments, you'll need a TF-Chain account and a twin registered. You'll ne
 ![](img/add_account_2.jpg)
 ![](img/add_account_3.jpg)
 
-!!!include:grid3_testnet_account_activation
 - Fund the account with test funds (Click on send funds from the account of Alice to your account name)
 ![](img/substrate_send_funds.jpg)
 

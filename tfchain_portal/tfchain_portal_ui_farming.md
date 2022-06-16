@@ -2,7 +2,7 @@
 
 If you want to start farming, you need a farmID, the ID of the farm that is owning the hardware node(s) you connect to the TFGrid. 
 
-!!!include:tfchain_portal_list
+{"gitdown": "include", "file": "tfchain_portal_list.md"}
 
 Click `CREATE FARM` and choose a name. 
 
@@ -47,4 +47,4 @@ After booting a node, the info will become available in your portal, including t
 
 In the upper right corner, you can click on `CAPACITY EXPLORER` to get a view of all capacity connected to TFGrid v3. For more info, see [here](explorer_home).
 
-!!!include:tfchain_portal_toc
+{"gitdown": "include", "file": "tfchain_portal_toc.md"}

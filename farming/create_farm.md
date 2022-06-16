@@ -6,7 +6,7 @@ The Grid has three subnetworks, devnet, testnet, and mainnet. Devnet and testnet
 
 Navigate to the appropriate portal for the network you are joining, linked below:
 
-!!!include:tfchain_portal_list
+{"gitdown": "include", "file": "./../tfchain_portal/tfchain_portal_list.md"}
 
 ### Activate account and create twin
 

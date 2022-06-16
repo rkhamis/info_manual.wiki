@@ -1,4 +1,4 @@
-!!!include:grid3_javascript_loadclient
+{"gitdown": "include", "file": "grid3_javascript_loadclient.md"}
 
 ## Deploying multiple VMs
 

@@ -2,7 +2,7 @@
 
 Deployments List is a generic weblet for listing deployments on Threefold Grid
 
-!!!include:weblets_play_go
+{"gitdown": "include", "file": "weblets_play_go.md"}
 - make sure you have a [profile](weblets_profile_manager) activated
 - click on Deployments
 

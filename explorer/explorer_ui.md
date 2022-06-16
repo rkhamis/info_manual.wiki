@@ -55,4 +55,4 @@ A map is available with a global overview, showing in which countries capacity i
 
 ![capacity_distribution](img/explorer_nodes_distribution.png)
 
-!!!include:explorer_toc
+{"gitdown": "include", "file": "explorer_toc.md"}

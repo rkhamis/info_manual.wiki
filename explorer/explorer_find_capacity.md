@@ -6,7 +6,7 @@ Before you can deploy on the TFGrid you need to find a node which fits your requ
 
 ## Use the explorer you need for your chosen tfgrid net.
 
-!!!include:explorer_list
+{"gitdown": "include", "file": "explorer_list.md"}
 
 ## Use filter to select Country & Requirement for Public IP's
 

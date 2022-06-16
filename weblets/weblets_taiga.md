@@ -3,7 +3,7 @@
 [Taiga](https://www.taiga.io/) is the project management tool for multi-functional agile teams. It has a rich feature set and at the same time it is very simple to start with through its intuitive user interface.
 
 
-!!!include:weblets_play_go
+{"gitdown": "include", "file": "weblets_play_go.md"}
 - Make sure you have an activated [profile](weblets_profile_manager)
 - Click on the **Taiga** tab
 

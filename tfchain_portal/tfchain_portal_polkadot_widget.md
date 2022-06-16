@@ -16,4 +16,4 @@ Extensions are available for the Google Chrome and Firefox browsers.
 
 This browser extension manages accounts and allows the signing of transactions with those accounts. It does not inject providers for use by dapps at this early point, nor does it perform wallet functions, e.g send funds.
 
-!!!include:tfchain_portal_toc
+{"gitdown": "include", "file": "tfchain_portal_toc.md"}

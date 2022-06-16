@@ -31,7 +31,7 @@ A deposit of tokens from the Stellar network onto TF-Chain needs to happen from 
 
 Go to portal
 
-!!!include:tfchain_portal_list
+{"gitdown": "include", "file": "tfchain_portal_list.md"}
 
 ![](img/grid3_portal_deposit_tft.png ':size=400')
 
@@ -41,7 +41,7 @@ Sending tokens to the Stellar network can happen from this portal, after indicat
 
 Go to portal
 
-!!!include:tfchain_portal_list
+{"gitdown": "include", "file": "tfchain_portal_list.md"}
 
 ![](img/grid3_portal_withdraw_tft.png ':size=400')
 
@@ -49,5 +49,5 @@ Click on `SUBMIT WITHDRAW` and sign using your password.
 
 ![](img/grid3_portal_transaction_sign.png ':size=400')
 
-!!!include:tfchain_portal_toc
+{"gitdown": "include", "file": "tfchain_portal_toc.md"}
 
