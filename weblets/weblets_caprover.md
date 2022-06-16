@@ -1,3 +1,5 @@
+<a name="user-content-caprover"></a>
+<a name="caprover"></a>
 # Caprover
 
 ![](img/caprover_1.png)
@@ -25,15 +27,22 @@ It has following benefits :
 - super good monitoring
 - can be extended over the TFGrid
 
+<a name="user-content-caprover-requirements"></a>
+<a name="caprover-requirements"></a>
 ### Requirements
 
 - you need an account on TF-Chain, and there needs to be TFT on the account (see getting started)
 - [Make sure your profile is activated](weblets_profile_manager)
 - [Unlock your profile on profile manager, if already filled in before](profile_manager_unlock)
 
+<a name="user-content-caprover-usage"></a>
+<a name="caprover-usage"></a>
 ### Usage
 
-{"gitdown": "include", "file": "weblets_play_go.md"}
+- Choose one of the networks:
+  -  https://play.dev.grid.tf for Devnet.
+  -  https://play.test.grid.tf for Testnet.
+  -  https://play.grid.tf for Mainnet.
 
 ![](img/new_cap1.png)
 
@@ -49,6 +58,8 @@ It has following benefits :
 
 Deployment will take couple of minutes.
 
+<a name="user-content-caprover-the-domain-name"></a>
+<a name="caprover-the-domain-name"></a>
 ### The Domain Name
 
 - e.g. I choose ```apps.openly.life``` which is a domain name who will point to the ip address of the CapRover (which we only know after install).
@@ -58,6 +69,8 @@ Deployment will take couple of minutes.
 
 > Note how the *.apps.openly.life points to the public IPv4 address as has been returned from the deployment.
 
+<a name="user-content-caprover-how-to-know-what-the-ip-address-is"></a>
+<a name="caprover-how-to-know-what-the-ip-address-is"></a>
 ### How to know what the IP address is?
 
 Go back to your CapRover weblet and go to the deployment list. Click on `Show Details`.
@@ -114,6 +127,8 @@ Click on details if you want to see more details
 }
 ```
 
+<a name="user-content-caprover-how-to-access-the-admin-interface"></a>
+<a name="caprover-how-to-access-the-admin-interface"></a>
 ### How to access the admin interface ?
 
 - make sure your public IP address (in my case ```185.206.122.136```) is filled in in the domain name record.
@@ -128,6 +143,8 @@ You should now see
 
 ![](img/captain_login+weblet_caprover_.png)
 
+<a name="user-content-caprover-how-to-work-with-caprover"></a>
+<a name="caprover-how-to-work-with-caprover"></a>
 ### How to work with CapRover
 
 > [see our caprover admin small tutorial](weblets_caprover_admin)

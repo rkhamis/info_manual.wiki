@@ -1,8 +1,13 @@
+<a name="user-content-casperlabs"></a>
+<a name="casperlabs"></a>
 # CasperLabs
 
 [Casper Network](https://casperlabs.io/)is a blockchain protocol built from the ground up to remain true to core Web3 principles and adapt to the needs of our evolving world.
 
-{"gitdown": "include", "file": "weblets_play_go.md"}
+- Choose one of the networks:
+  -  https://play.dev.grid.tf for Devnet.
+  -  https://play.test.grid.tf for Testnet.
+  -  https://play.grid.tf for Mainnet.
 - Make sure you have an activated [profile](weblets_profile_manager)
 - Click on the **Casperlabs** tab
 

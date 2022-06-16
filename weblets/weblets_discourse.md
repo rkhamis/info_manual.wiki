@@ -1,9 +1,14 @@
+<a name="user-content-discourse"></a>
+<a name="discourse"></a>
 # Discourse
 
 [Discourse](https://www.discourse.org/) is the 100% open source discussion platform built for the next decade of the Internet. Use it as a mailing list, discussion forum, long-form chat room, and more!
 
 
-{"gitdown": "include", "file": "weblets_play_go.md"}
+- Choose one of the networks:
+  -  https://play.dev.grid.tf for Devnet.
+  -  https://play.test.grid.tf for Testnet.
+  -  https://play.grid.tf for Mainnet.
 - Make sure you have an activated [profile](weblets_profile_manager)
 - Click on the **Discourse** tab
 

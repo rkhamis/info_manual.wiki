@@ -1,8 +1,13 @@
+<a name="user-content-presearch"></a>
+<a name="presearch"></a>
 # Presearch
 
 [Presearch](https://www.presearch.io/) is a community-powered, decentralized search engine that provides better results while protecting your privacy and rewarding you when you search. This weblet deploys a Presearch node. Presearch Nodes are used to process user search requests, and node operators earn Presearch PRE tokens for joining and supporting the network.
 
-{"gitdown": "include", "file": "weblets_play_go.md"}
+- Choose one of the networks:
+  -  https://play.dev.grid.tf for Devnet.
+  -  https://play.test.grid.tf for Testnet.
+  -  https://play.grid.tf for Mainnet.
 - Make sure you have an activated [profile](weblets_profile_manager)
 - Click on the **Presearch** tab
 
@@ -21,6 +26,8 @@ __Process__
 
 - Or use **Manual** and type a specific node number to deploy on.
 
+<a name="user-content-presearch-now-what-if-you-already-have-a-presearch-node-deployed-somewhere-and-would-like-to-migrate-to-threefold"></a>
+<a name="presearch-now-what-if-you-already-have-a-presearch-node-deployed-somewhere-and-would-like-to-migrate-to-threefold"></a>
 ### Now what if you already have a Presearch node deployed somewhere and would like to migrate to Threefold?
 
 We got you! All you need to do is:

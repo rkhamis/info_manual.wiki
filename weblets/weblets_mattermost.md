@@ -1,9 +1,14 @@
+<a name="user-content-mattermost"></a>
+<a name="mattermost"></a>
 # Mattermost
 
 [Mattermost](https://mattermost.com/) A single point of collaboration. Designed specifically for digital operations.
 
 
-{"gitdown": "include", "file": "weblets_play_go.md"}
+- Choose one of the networks:
+  -  https://play.dev.grid.tf for Devnet.
+  -  https://play.test.grid.tf for Testnet.
+  -  https://play.grid.tf for Mainnet.
 - Make sure you have an activated [profile](weblets_profile_manager)
 - Click on the **Mattermost** tab
 

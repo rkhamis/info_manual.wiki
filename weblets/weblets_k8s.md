@@ -1,14 +1,21 @@
-# Kubernetes 
+<a name="user-content-kubernetes"></a>
+<a name="kubernetes"></a>
+# Kubernetes
 
 Kubernetes is the standard container orchestration tool.
 
 On the TF grid, Kubernetes clusters can be deployed out of the box. We have implemented [K3S](https://k3s.io/), a full-blown Kubernetes offering that uses only half of the memory footprint. It is packaged as a single binary and made more lightweight to run workloads in resource-constrained locations (fits e.g. IoT, edge, ARM workloads).
 
-{"gitdown": "include", "file": "weblets_play_go.md"}
+- Choose one of the networks:
+  -  https://play.dev.grid.tf for Devnet.
+  -  https://play.test.grid.tf for Testnet.
+  -  https://play.grid.tf for Mainnet.
 - Make sure you have an activated [profile](weblets_profile_manager) 
 - Click on the **Kubernetes** tab
 
-### **Configs** tab
+<a name="user-content-kubernetes-configs-tab"></a>
+<a name="kubernetes-configs-tab"></a>
+### <strong>Configs</strong> tab
 
 ![](img/new_k8s1.png)
 
@@ -18,7 +25,9 @@ On the TF grid, Kubernetes clusters can be deployed out of the box. We have impl
 - `Network Name`: It's used for Wireguard's private network.
 - `Network IP Range`: It's a private subnet for Wireguard's network. You could use the auto-generated one or replace it with a **private** subnet.
 
-### **Master** and **Worker** tabs
+<a name="user-content-kubernetes-master-and-worker-tabs"></a>
+<a name="kubernetes-master-and-worker-tabs"></a>
+### <strong>Master</strong> and <strong>Worker</strong> tabs
 
 ![](img/new_k8s2.png)
 ![](img/new_k8s3.png)
@@ -26,6 +35,8 @@ On the TF grid, Kubernetes clusters can be deployed out of the box. We have impl
 > Currently, we only support "single-master-multi-worker" k8s clusters. So you could always add more than one worker node by clicking on the **+** in the ***Worker*** tab.
 
 
+<a name="user-content-kubernetes-kubeconfig"></a>
+<a name="kubernetes-kubeconfig"></a>
 ### Kubeconfig
 Once the cluster is ready, you can SSH into the cluster using `ssh root@IP`
 > IP can be the public IP or the planetary network IP
@@ -65,6 +76,8 @@ If you want to use kubectl through another machine, you need to change the line 
 replace PLANETARYIP_OR_PUBLICIP with the IP you want to reach th cluster through.
 
 
+<a name="user-content-kubernetes-manage-workers"></a>
+<a name="kubernetes-manage-workers"></a>
 ### Manage Workers
 Add or Remove workers in any **Kubernetes cluster**.
 ```html

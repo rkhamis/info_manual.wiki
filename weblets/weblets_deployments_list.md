@@ -1,8 +1,13 @@
+<a name="user-content-deployments-list"></a>
+<a name="deployments-list"></a>
 # Deployments List
 
 Deployments List is a generic weblet for listing deployments on Threefold Grid
 
-{"gitdown": "include", "file": "weblets_play_go.md"}
+- Choose one of the networks:
+  -  https://play.dev.grid.tf for Devnet.
+  -  https://play.test.grid.tf for Testnet.
+  -  https://play.grid.tf for Mainnet.
 - make sure you have a [profile](weblets_profile_manager) activated
 - click on Deployments
 

@@ -1,8 +1,13 @@
+<a name="user-content-virtual-machine"></a>
+<a name="virtual-machine"></a>
 # Virtual Machine
 
 Deploy a new virtual machine on the Threefold Grid
 
-{"gitdown": "include", "file": "weblets_play_go.md"}
+- Choose one of the networks:
+  -  https://play.dev.grid.tf for Devnet.
+  -  https://play.test.grid.tf for Testnet.
+  -  https://play.grid.tf for Mainnet.
 - Make sure you have an activated [profile](weblets_profile_manager) 
 - Click on the **Virtual Machine** tab
 

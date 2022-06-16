@@ -1,9 +1,13 @@
+<a name="user-content-explorer-ui"></a>
+<a name="explorer-ui"></a>
 # Explorer UI
 
 ![explorer0](img/explorer0.png)
 
 Explorer UI helps exploring the capacity connected to Threefold Grid. Searching for nodes, farms, gateways .. etc. It also supports Dark mode for more comfortable navigation.
 
+<a name="user-content-explorer-ui-statistics"></a>
+<a name="explorer-ui-statistics"></a>
 ## Statistics
 
 ![statistics](img/explorer_statistics.png)
@@ -17,16 +21,22 @@ Here you can see generic overview about
 - the capacity CRU, SRU, HRU, MRU
 - the number of public IPs available
 
+<a name="user-content-explorer-ui-exploring-farms"></a>
+<a name="explorer-ui-exploring-farms"></a>
 ## Exploring farms
 
 You can see a list of all farms with filtering options
 ![explorer_farms](img/explorer_farms.png)
 
+<a name="user-content-explorer-ui-farm-details"></a>
+<a name="explorer-ui-farm-details"></a>
 ## Farm details
 
 Click on a farm shows up the farm details information
 ![explorer_farm_details](img/explorer_farm_details.png)
 
+<a name="user-content-explorer-ui-exploring-nodes"></a>
+<a name="explorer-ui-exploring-nodes"></a>
 ## Exploring nodes
 
 Explorer UI allows exploring the nodes and filtering them by many filtering option 
@@ -55,4 +65,13 @@ A map is available with a global overview, showing in which countries capacity i
 
 ![capacity_distribution](img/explorer_nodes_distribution.png)
 
-{"gitdown": "include", "file": "explorer_toc.md"}
+<a name="user-content-explorer-ui-explorer-information"></a>
+<a name="explorer-ui-explorer-information"></a>
+## Explorer Information
+
+- [Find Capacity](explorer_find_capacity)
+- [GraphQL Support](explorer_graphql_intro)
+- [User Interface](explorer_ui)
+- [Report Issues or Ask For Features](explorer_report_issues)
+
+

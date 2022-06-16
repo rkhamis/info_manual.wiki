@@ -1,4 +1,6 @@
 
+<a name="user-content-create-an-account-for-tfchain-using-polkadot-ui"></a>
+<a name="create-an-account-for-tfchain-using-polkadot-ui"></a>
 # Create an Account for TFChain using Polkadot UI
 
 > make sure [extension is installed](tfchain_portal_polkadot_widget)
@@ -19,8 +21,20 @@ Once the account is generated, activate it by accepting the Terms & Conditions. 
 
 ![](img/grid3_portal_terms_conditions.png ':size=600')
 
-{"gitdown": "include", "file": "tfchain_portal_list.md"}
+
+- on [Devnet](https://portal.dev.grid.tf/)
+- on [Testnet](https://portal.test.grid.tf/)
+- on [Mainnet](https://portal.grid.tf/)
+
 
 >> PLEASE DO NOT FORGET TO REMEMBER YOUR MNEMONIC WORDS, YOU WILL NEED THEM IN NEXT STEPS.
 
-{"gitdown": "include", "file": "tfchain_portal_toc.md"}
+<a name="user-content-create-an-account-for-tfchain-using-polkadot-ui-more-info"></a>
+<a name="create-an-account-for-tfchain-using-polkadot-ui-more-info"></a>
+## More Info
+
+- [TFChain Portal Home](tfchain_portal_home)
+- [Install Polkadot Widget](tfchain_portal_polkadot_widget)
+- [Activate your account on TFChain](tfchain_portal_ui_activation)
+- [Manage your Tokens on TFChain](tfchain_portal_ui_tokens) e.g. transfer TFT to TFChain
+- [Activate your farmer account and nodes on TFChain](tfchain_portal_ui_farming)

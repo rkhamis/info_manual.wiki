@@ -1,9 +1,14 @@
 
+<a name="user-content-unlock-profile-manager"></a>
+<a name="unlock-profile-manager"></a>
 # Unlock Profile Manager
 
 To unlock a previously created profile manager, do the following steps:
 
-{"gitdown": "include", "file": "weblets_play_go.md"}
+- Choose one of the networks:
+  -  https://play.dev.grid.tf for Devnet.
+  -  https://play.test.grid.tf for Testnet.
+  -  https://play.grid.tf for Mainnet.
 - Go to the **Activate Profile Manager** tab.
 - Fill in the **Profile Manager Password** used when you created the profile
 - Click `Load Profiles`
